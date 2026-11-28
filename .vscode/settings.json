@@ -1,0 +1,14 @@
+{
+  "sqltools.connections": [
+    {
+      "name": "video_games_db (PostgreSQL)",
+      "driver": "PostgreSQL",
+      "server": "localhost",
+      "port": 5432,
+      "database": "video_games_db",
+      "username": "postgres",
+      "askForPassword": true,
+      "previewLimit": 50
+    }
+  ]
+}
